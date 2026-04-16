@@ -1,0 +1,45 @@
+:root {
+  --text: #1a1a1a;          /* Neutral dark text */
+  --text-h: #0d0d0d;        /* Stronger heading text */
+  --bg: #ffffff;            /* Clean white background */
+  --border: #e0e0e0;        /* Light gray borders */
+  --code-bg: #f9f9f9;       /* Subtle off-white for code blocks */
+  --accent: #e60073;        /* Bright magenta/pink accent */
+  --accent-bg: rgba(230, 0, 115, 0.1);
+  --accent-border: rgba(230, 0, 115, 0.5);
+  --social-bg: rgba(245, 245, 245, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px,
+    rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #b0b0b0;        /* Softer gray for dark mode text */
+    --text-h: #f5f5f5;      /* Bright headings */
+    --bg: #0a0a14;          /* Deep navy background */
+    --border: #2a2a3a;      /* Darker borders */
+    --code-bg: #1e1e2e;     /* Dark navy for code blocks */
+    --accent: #ff1a8c;      /* Vibrant magenta accent */
+    --accent-bg: rgba(255, 26, 140, 0.15);
+    --accent-border: rgba(255, 26, 140, 0.5);
+    --social-bg: rgba(40, 40, 60, 0.5);
+    --shadow:
+      rgba(0, 0, 0, 0.4) 0 10px 15px -3px,
+      rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  }
+
+  #social .button-icon {
+    filter: invert(1) brightness(2);
+  }
+}

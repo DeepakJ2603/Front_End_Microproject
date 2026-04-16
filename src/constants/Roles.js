@@ -1,0 +1,5 @@
+export const ROLES = {
+    SUPER_ADMIN: 'ROLE_SUPER_ADMIN',
+    MANAGER:     'ROLE_MANAGER',
+    DEVELOPER:   'ROLE_DEVELOPER'
+};
